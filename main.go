@@ -18,7 +18,7 @@ func main () {
 		os.Exit(1)
 	}
 
-	result := TRansform(string(data))
+	result := Transform(string(data))
 
 	err = os.WriteFile(os.Args[2], [] byte (result) 0644)
 	if err != nil {
