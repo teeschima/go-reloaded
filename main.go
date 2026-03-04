@@ -5,7 +5,7 @@ import (
 	"os"
 )
 
-func main () {
+func main() {
 
 	if len(os.Args) != 3 {
 		fmt.Println("Usage: go run . input.txt output.txt")
@@ -20,7 +20,7 @@ func main () {
 
 	result := Transform(string(data))
 
-	err = os.WriteFile(os.Args[2], [] byte (result) 0644)
+	err = os.WriteFile(os.Args[2], []byte(result), 0644)
 	if err != nil {
 		fmt.Println("Error writing file:", err)
 		os.Exit(1)
